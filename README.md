@@ -48,3 +48,6 @@ I also aim to gain practical experience in digital technologies, enhance my codi
 
 ✨ *Thanks for visiting my profile!*
 ✨ *“Learning step by step to build a strong digital future.”*
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=600&lines=✨+Thanks+for+visiting+my+profile!;✨+Learning+step+by+step+to+build+a+strong+digital+future." />
+</p>
