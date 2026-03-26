@@ -46,8 +46,6 @@ I want to learn practical digital literacy skills, improve my coding ability, an
 I also aim to gain practical experience in digital technologies, enhance my coding skills, and build confidence in using digital platforms responsibly and efficiently.
 ---
 
-✨ *Thanks for visiting my profile!*
-✨ *“Learning step by step to build a strong digital future.”*
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=600&lines=✨+Thanks+for+visiting+my+profile!;✨+Learning+step+by+step+to+build+a+strong+digital+future." />
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&color=000000&size=22&lines=✨+Thanks+for+visiting+my+profile!;✨+Learning+step+by+step+to;build+a+strong+digital+future." />
 </p>
